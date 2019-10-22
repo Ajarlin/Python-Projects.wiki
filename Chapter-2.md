@@ -1,5 +1,5 @@
 # Variables and Simple Data Types
- >> variable_name = variable_value
+ variable_name = variable_value
 
 # Variable String Example
 ```python
