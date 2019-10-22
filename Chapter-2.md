@@ -1,14 +1,14 @@
 ## Naming and Using Variables
  **Contain**
-       * Only letters
-       * Only numbers
-       * Only underscores
-       * Can start with an underscore or letters, not numbers
+*  Only letters
+*  Only numbers
+*  Only underscores
+*  Can start with an underscore or letters, not numbers
 
  **Can't Contain**
-       * spaces
-       * keywords
-       * function names
+* spaces
+* keywords
+* function names
 
 ## Variables and Simple Data Types
  variable_name = variable_value
