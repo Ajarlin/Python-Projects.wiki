@@ -1,3 +1,8 @@
+## String commands 
+> whitespace: \t creates a tab
+
+> newline: \n adds a new line in the string
+
 ## Naming and Using Variables
  **Contain**
 *  Only letters
