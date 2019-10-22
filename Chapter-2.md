@@ -29,3 +29,17 @@
 message = "Hello World"
 print(message)
 ```
+
+## Changing Case
+```python
+# title() => changes each word to title case, where each word begins with a capital letter
+message = "hello world"
+print(message.title())
+```
+```python
+# upper() => changes each character to be capitalized 
+# lower() => changes each character to be lower case
+message = "hello world"
+print(message.upper())
+print(message.lower())
+```
