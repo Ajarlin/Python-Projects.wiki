@@ -1,3 +1,13 @@
+## Windows Commands
+> cd to change directory
+>> cd .. to back to previous folder/parent
+>> cd _folder_name_ to go to folder
+> mkdir _folder_name_ make a folder with the given name
+
+
+## Running Python Python
+> python _program_name_.py
+
 ## Hello World
 ```python
 print("Hello Python World")
