@@ -14,6 +14,15 @@
  Variables are labels for values
  variable_name = variable_value
 
+## Data Types
+ **Strings**
+> A series of characters
+
+> Anything inside "this" or 'this' is considered a string
+
+> "" allow for for quotes and apostrophes , while '' does not
+
+
 ## Variable String Example
 ```python
 #variable
