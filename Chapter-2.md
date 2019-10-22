@@ -11,6 +11,7 @@
 * function names
 
 ## Variables and Simple Data Types
+ Variables are labels for values
  variable_name = variable_value
 
 ## Variable String Example
