@@ -6,6 +6,7 @@
 
 > **mkdir _folder_name_** make a folder with the given name
 
+> **dir** gets the files/folders in current or specified directory
 
 ## Running Python Python
 > python _program_name_.py
