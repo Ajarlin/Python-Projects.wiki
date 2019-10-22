@@ -6,10 +6,9 @@
        * Can start with an underscore or letters, not numbers
 
  **Can't Contain**
-       * Only letters
-       * Only numbers
-       * Only underscores
-       * Can start with an underscore or letters, not numbers
+       * spaces
+       * keywords
+       * function names
 
 ## Variables and Simple Data Types
  variable_name = variable_value
