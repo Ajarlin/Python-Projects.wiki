@@ -20,8 +20,10 @@
 
 > Anything inside "this" or 'this' is considered a string
 
-> "" allow for for quotes and apostrophes , while '' does not
+> " " allow for for quotes and apostrophes , while '' does not
 
+> f" " Allows us to insert a variable into a string, called _f-strings_ 
+>> f being for format, b/c Python formats the string by replacing the name of any variable in brace
 
 ## Variable String Example
 ```python
@@ -42,4 +44,12 @@ print(message.title())
 message = "hello world"
 print(message.upper())
 print(message.lower())
+```
+
+## Variables in String
+```python
+first_name = "Ava"
+last_name = "Montecristo"
+full_name = f"{first_name} {last_name}"
+print(f"Hello, {full_name.title()}!")
 ```
