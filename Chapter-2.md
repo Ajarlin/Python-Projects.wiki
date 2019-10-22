@@ -58,3 +58,14 @@ last_name = "Montecristo"
 full_name = f"{first_name} {last_name}"
 print(f"Hello, {full_name.title()}!")
 ```
+
+## Remove White Space
+```python
+favorite_language = 'Python ' 
+print(favorite_language)
+#strip spaces
+#rstrip() => strips white spaces from right side
+#lstrip() => strips white spaces from left side
+#strip()  => strips white space from both sides
+print(favorite_language.rstrip())
+```
