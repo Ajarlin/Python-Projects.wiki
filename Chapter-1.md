@@ -1,8 +1,8 @@
 ## Windows Commands
-> **cd **to change directory
+> **cd** to change directory
 >> **cd ..** to back to previous folder/parent
 
->> **cd _folder_name_ **to go to folder
+>> **cd _folder_name_** to go to folder
 
 > **mkdir _folder_name_** make a folder with the given name
 
