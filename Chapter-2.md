@@ -30,6 +30,8 @@
 > f" " Allows us to insert a variable into a string, called _f-strings_ 
 >> f being for format, b/c Python formats the string by replacing the name of any variable in brace
 
+> reverse a string name_of_str[::-1]
+
 ## Variable String Example
 ```python
 #variable
