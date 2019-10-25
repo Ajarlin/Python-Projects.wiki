@@ -71,3 +71,26 @@ print(favorite_language)
 #strip()  => strips white space from both sides
 print(favorite_language.rstrip())
 ```
+
+# Numbers
+_Order of operation matters_
+*  **add**:  2+3  
+*  **subtract**: 3-2  
+*  **multiply**: 2*3  
+*  **divide**: 3/2  
+*  **Exponential**: 3**2 is the same as 3^2
+
+## Floats
+.1 * .1 = .2  
+ 3 * .2  = 9.0
+
+## Underscore in numbers  
+_Python ignores underscore when storing_  
+universe_age = 14_000_000_000
+
+## Multiple Assignments  
+>> x, y, z = 0, 0, 0  
+
+## Constants
+A **constant** is a variable who values stay the same throughout the title and thus programmers **treat all capitals letters as constants**
+
