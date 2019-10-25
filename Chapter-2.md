@@ -94,3 +94,9 @@ universe_age = 14_000_000_000
 ## Constants
 A **constant** is a variable who values stay the same throughout the title and thus programmers **treat all capitals letters as constants**
 
+# Comments
+The hash mark '#' indicates a comment, anything after the hash mark is ignored by the Python interpreter
+### Good Comments  
+```python
+import this
+```
