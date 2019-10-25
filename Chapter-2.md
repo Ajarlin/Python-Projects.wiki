@@ -32,14 +32,14 @@
 
 > reverse a string **name_of_str[::-1]**
 
-## Variable String Example
+### Variable String Example
 ```python
 #variable
 message = "Hello World"
 print(message)
 ```
 
-## Changing Case
+### Changing Case
 ```python
 # title() => changes each word to title case, where each word begins with a capital letter
 message = "hello world"
@@ -53,7 +53,7 @@ print(message.upper())
 print(message.lower())
 ```
 
-## Variables in String
+### Variables in String
 ```python
 first_name = "Ava"
 last_name = "Montecristo"
@@ -61,7 +61,7 @@ full_name = f"{first_name} {last_name}"
 print(f"Hello, {full_name.title()}!")
 ```
 
-## Remove White Space
+### Remove White Space
 ```python
 favorite_language = 'Python ' 
 print(favorite_language)
@@ -80,23 +80,23 @@ _Order of operation matters_
 *  **divide**: 3/2  
 *  **Exponential**: 3**2 is the same as 3^2
 
-## Floats
+### Floats
 .1 * .1 = .2  
  3 * .2  = 9.0
 
-## Underscore in numbers  
+### Underscore in numbers  
 _Python ignores underscore when storing_  
 universe_age = 14_000_000_000
 
-## Multiple Assignments  
+### Multiple Assignments  
 >> x, y, z = 0, 0, 0  
 
-## Constants
+### Constants
 A **constant** is a variable who values stay the same throughout the title and thus programmers **treat all capitals letters as constants**
 
 # Comments
 The hash mark '#' indicates a comment, anything after the hash mark is ignored by the Python interpreter
-### Good Comments  
+### The Zen of Python
 ```python
 import this
 ```
