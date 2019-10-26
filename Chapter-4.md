@@ -82,3 +82,37 @@ print(my_foods)
 print(friends_food)
 ```
 
+# Tuples
+A list of items that cannot be changed, as they are immutable, and an immutable list is called a tuple
+**Defining a Tuple:** It looks like a list instead we use parenthesis
+```python
+dimension = (200,300)
+print(dimension[0])
+print(dimension[1])
+```
+
+### Iterating through a tuple
+```python
+dimensions = (200,300)
+for dimension in dimensions:
+    print(dimension)
+```
+
+### Writing Over a tuple
+```python
+dimensions = (300,400)
+for dimension in dimensions:
+    print(dimension)
+```
+
+# Styling Your Code
+### Indentation
+It's recommend to have four spaces or a tab per indentation level
+DO NOT MIX SPACES AND TABS
+
+### Line Length
+Each line should be less than 80 characters, some prefer 99 characters
+Comments should at most 72 character per line
+
+### Blank Lines
+To group parts of your program visually, use blank lines
