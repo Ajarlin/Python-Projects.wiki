@@ -80,7 +80,7 @@ print(alien_o)
 print(point_value)
 ```
 
-### Looping through a dictionary
+# Looping through a dictionary
 ```python
 user = {
     "username" : "The_first",
@@ -127,4 +127,43 @@ for name in fav_lang.keys():
 for language in fav_lang.values():
     print(language.title())
 
+```
+
+# List of dicts.
+```python
+alien_0 = {"color": "green", "points":5}
+alien_1 = {"color": "yellow", "points":10}
+alien_2 = {"color": "red", "points":10}
+
+aliens = [alien_0, alien_1, alien_2]
+
+for alien in aliens:
+    print(alien)
+```
+
+# A List in a Dict
+```python
+pizza = {
+    "crust": "thick",
+    "toppings" : ["mushrooms", "onions", "extra cheese"],
+}
+
+print(f"You ordered a {pizza['crust']}-crust pizza")
+```
+
+# A dict in a Dict
+```python
+users = {
+    "scientist": {
+    "first" : "albert",
+    "last" : "einstein",
+    "location" : "princeton",
+    },
+
+}
+
+# scientist is the key for alberrt einstein
+for username, user_info in users.items():
+    print(f"\n Username: {username}")
+    print(f"\n fullname: {user_info['first']} and {user_info['last']}")
 ```
