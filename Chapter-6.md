@@ -45,7 +45,7 @@ print(alien_o)
 ```
 
 ### Removing key-value pairs
-del dict["name_of_key"]
+> del dict["name_of_key"]
 ```python 
 alien_o = {"color": "green", "points":5}
 print(alien_o["color"])
@@ -59,4 +59,72 @@ alien_o["color"] = "blue"
 del alien_o["points"]
 
 print(alien_o)
+```
+
+# Using _**get()**_ to access Values  
+Why? What if a key-pair value does not exist in a dictionary
+```python
+alien_o = {"color": "green", "points":5}
+print(alien_o["color"])
+print(alien_o["points"])
+
+alien_o["x_position"] = 0
+alien_o["y_position"] = 25
+
+alien_o["color"] = "blue"
+
+del alien_o["points"]
+
+point_value = alien_o.get("points", "No point value assigned.")
+print(alien_o)
+print(point_value)
+```
+
+### Looping through a dictionary
+```python
+user = {
+    "username" : "The_first",
+    "first" : "Jarin",
+    "last" : "Almanzar",
+}
+
+for key, value in user.items():
+    print(f"key is {key}")
+    print(f"value is {value}\n")
+```
+
+
+### Example 2 Of looping
+```python
+fav_lang = {
+    "jarlin" : "python",
+    "Cris" : "Java",
+    "Dante" : "SQL",
+    "Arvin" : "C",
+}
+
+for name, language in fav_lang.items():
+    print(f"{name}'s favorite language is {language}")
+```
+
+### Looping Through all key and values in Dictionary
+key() returns the keys of a dict  
+values() returns the values of a dict
+values()
+```python
+fav_lang = {
+    "jarlin" : "python",
+    "Cris" : "Java",
+    "Dante" : "SQL",
+    "Arvin" : "C",
+}
+
+# For keys
+for name in fav_lang.keys():
+    print(name.title())
+
+# For values
+for language in fav_lang.values():
+    print(language.title())
+
 ```
