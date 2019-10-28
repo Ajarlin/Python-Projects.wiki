@@ -63,3 +63,58 @@ elif age < 18:
 else: 
     print("Admission Cost is $40")
 ```
+
+## Omitting the Else block
+The **else block is not required** in python, thus you can have a chain of Elif blocks without needing an else statement.
+
+### Alien color
+```python
+alien_color = ['red', 'yellow', 'green']
+alien = alien_color[2]
+
+if alien is "green":
+    print("You have earned 5 points")
+elif alien is "yellow":
+    print("You have earned 1 points")
+elif alien is "red":
+    print("You have earned 2 points")
+```
+
+### Stages of life elif 
+```python
+age = 24
+
+if age < 2:
+    print("You are a baby")
+elif age > 2 and age <= 4:
+    print("You are a toddler")
+elif age > 4 and age <= 13:
+    print("You are a kid")
+elif age > 13 and age <= 20:
+    print("You are a teenager")
+elif age > 20 and age <= 65:
+    print("You are an Adult")
+elif age > 65:
+    print("You are an elder")
+```
+
+### List and if-else
+```python
+toppings = ['Pepper', 'mushroom', 'pep', 'onions', 'bbq']
+
+for top in toppings:
+    if top is 'Pepper':
+        print(f"Adding {top}")
+```
+
+### Checking that a list is not empty
+```python
+toppings = ['Pepper', 'mushroom', 'pep', 'onions', 'bbq']
+
+if toppings:
+    for top in toppings:
+        if top is 'Pepper':
+             print(f"Adding {top}")
+else:
+     print("Are you sure you want a plain pizza")
+```
