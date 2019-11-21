@@ -23,7 +23,7 @@ while curr_num <= 5:
     curr_num+=1
 ```
 
-Let the user quit  
+### Let the user quit  
 ```python
 prompt = "Tell me something, and I will repeat it back to you."
 prompt += "\n Enter 'quit' to end the program."
@@ -42,6 +42,18 @@ while active:
    
    if msg == 'quit':
         active = False
+   else:
+        print(msg)
+```
+
+### Using break to Exit a flag
+```python
+
+while True:
+   msg = input(prompt)
+   
+   if msg == 'quit':
+        break
    else:
         print(msg)
 ```
