@@ -41,6 +41,6 @@ import dog
 my_dog = dog.Dog('Willie', '6')
 
 print(my_dog.name, my_dog.age)
-print(my_dog.sit())
+my_dog.sit()
 
 ```
