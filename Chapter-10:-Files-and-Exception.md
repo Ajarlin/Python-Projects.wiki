@@ -41,3 +41,26 @@ with open('/user/jarlin/files/numbers.txt') as file_object:
 print(contents)
 ```
 
+### Making a List of Lines from a File
+```python
+with open('numbers.txt') as file_object:
+    lines = file_object.readlines()
+
+for line in lines:
+    print(line.strip())
+```
+
+# Writing to a File
+'w' write mode  
+
+```python
+filename = 'program.txt'
+with open(filename, 'w') as file_object:
+    file_object.write("I love programming")
+```
+
+# Exceptions
+Python uses special objects called exceptions to manage errors that arise during a program's execution.  
+If you don't handle the error, the program will halt and show a traceback.  
+
+Exceptions are handled by try-except blocks, which will make the program continue to run even with errors
