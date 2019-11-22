@@ -1,0 +1,43 @@
+# Files and Exception
+
+### Reading from a file
+
+**open()**   
+Open justs needs one argument, the name of the file you want to open.
+```python
+with open('numbers.txt') as file_object:
+```
+
+**read()**  
+Once we open the file we need to read it,
+```python
+with open('numbers.txt') as file_object:
+    contents = file_object.read()
+```
+
+**close()**  
+You can close the file using close()
+```python
+with open('numbers.txt') as file_object:
+    contents = file_object.read()
+print(contents)
+```
+
+
+
+### File Paths
+open() without a file path can only open a file if its stored in the current directory.
+```python
+with open('/user/jarlin/files/numbers.txt') as file_object:
+    contents = file_object.read()
+print(contents)
+```
+
+### Reading Line by Line
+```python
+with open('/user/jarlin/files/numbers.txt') as file_object:
+    for line in file_object:
+        print(line)
+print(contents)
+```
+
