@@ -9,7 +9,19 @@ Example a Dog Class
 ```python
 class Dog:
     """ A model of a dog """
-    def __intit__(self, name, age)
+    def __init__(self, name, age):
+        """ Inialize name and age attributes """
+        self.name = name
+        self.age = age
+
+    def sit(self):
+        """ Stimulate a dog sitting command """
+        print(f"{self.name} is now sitting.")
+
+    def roll_over(self):
+        """ Stimulate a dog rolling over command """
+        print(f"{self.name} rolled over!")
+
 ```
 
 # The __init__() method
@@ -21,4 +33,14 @@ The self parameter is required in the method definition, and it must come first 
 
 ### How to use the instance
 When we call the dog instance for example, we don't need to call self.  
-We call upon all the other arguments.
+We call upon all the other arguments.  
+
+```python
+import dog
+
+my_dog = dog.Dog('Willie', '6')
+
+print(my_dog.name, my_dog.age)
+print(my_dog.sit())
+
+```
