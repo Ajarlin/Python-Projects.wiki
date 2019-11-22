@@ -3,6 +3,12 @@ In object-oriented programming you write **_classes_** that represent real-world
   
 Making an object from a class is called **_instantiation_**, and you work with instances of a class.
 
+#### Styling classes
+```
+Class names should be written in CamelCase, no underscores  
+Every class should have a docstring immediately following the class definition  
+Every module should have a docstring to describe the function
+```
 ### Creating and Using a Class
 
 Example a Dog Class  
@@ -105,4 +111,12 @@ class puppy(Dog):
 my_dog = puppy('Paw', '1')
 print(my_dog.sit())
 
+```
+
+# Aliases
+We can the change the names of modules to better organized and reduce the length of text.  
+
+```python
+from eletric_car import ElectricCar as EC
+my_telsa = EC('telsa', 'roadstar', 2019)
 ```
