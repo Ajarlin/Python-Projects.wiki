@@ -64,3 +64,11 @@ Python uses special objects called exceptions to manage errors that arise during
 If you don't handle the error, the program will halt and show a traceback.  
 
 Exceptions are handled by try-except blocks, which will make the program continue to run even with errors
+
+```python
+try:
+    print(5/0)
+except ZeroDivisionError:
+    print("You can't divide by zero!")
+
+```
