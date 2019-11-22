@@ -41,3 +41,9 @@ import name_of_file
 # How to use
 name_of_file.name_of_method()
 ```
+
+#### Import a specific function
+```python
+from name_of_file import *
+
+```
