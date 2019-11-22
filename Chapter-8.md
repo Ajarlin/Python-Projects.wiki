@@ -29,3 +29,15 @@ def greet_user(name, age, **user_info):
 
 greet_user('Jarlin', 'Billy')
 ```
+
+# Modules
+A **__module__** is a file ending in .py that contains the code you want to import into your program.  
+An _**import**_ statement tells python to make the code in a module available in the currently running program.
+#### How to import  
+example: name_of_file.py
+```python
+import name_of_file
+
+# How to use
+name_of_file.name_of_method()
+```
