@@ -72,3 +72,23 @@ except ZeroDivisionError:
     print("You can't divide by zero!")
 
 ```
+
+# Storing Data
+A simple way to store data is using the json module, which allows you to dump simple Python data structures into a file and load the data from that file.  
+
+### json dump() and load() method
+```python
+import json
+
+numbers = [0,1,1,2,3,5,8]
+filename = 'numbers.json'
+
+with open(filename, 'w') as f:
+    json.dump(numbers, f)
+
+with open(filename) as f:
+    numbers = json.load(f)
+
+print(numbers)
+
+```
